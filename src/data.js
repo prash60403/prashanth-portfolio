@@ -40,7 +40,7 @@ export const projects = [
     tech: ["Python", "OpenCV", "Deep Learning", "FlaskAPI"],
     description:
       "Computer vision system to detect blood group from lab sample images, reducing manual errors and speeding up diagnostics.",
-    link: "https://github.com/prash60403/Blood-Group-Detection-Using-fingerprint",
+    link: "https://github.com/prash60403/Blood-Group-Detection-Using-fingerprint-Image",
   },
   {
     title: "Agro-Based Management System",
