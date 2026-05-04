@@ -68,15 +68,11 @@ function About() {
     <section id="about" className="section">
       <h2 className="section-title">About Me</h2>
       <p>
-        I'm a final-year Computer Science and Data Science student based in{" "}
-        {personalInfo.location}. I enjoy building full stack applications,
-        solving real-world problems with AI/ML, and Devops and continuously learning new
-        technologies.
+        I'm a Computer Science and Data Science graduate based in{" "}
+        {personalInfo.location}. I enjoy building scalable backend systems, AI-powered applications, and practical automation workflows using modern ML and cloud tooling.
       </p>
       <p>
-        I have worked on multiple projects like course recommendation systems,
-        autism prediction, blood detection, and agro management systems, and I’m
-        actively exploring MLOps, cloud, and scalable architectures.
+        My recent work focuses on LLM applications, RAG pipelines, agentic AI systems, and production-ready MLOps projects with CI/CD and containerized deployments.
       </p>
     </section>
   );
@@ -87,13 +83,13 @@ function Skills() {
     <section id="skills" className="section">
       <h2 className="section-title">Skills</h2>
       <div className="skills-grid">
-        <SkillCategory title="Languages" items={skills.languages} />
-        <SkillCategory title="Frontend" items={skills.frontend} />
-        <SkillCategory title="Backend" items={skills.backend} />
+        <SkillCategory title="Programming" items={skills.programming} />
+        <SkillCategory title="Frameworks" items={skills.frameworks} />
         <SkillCategory title="Databases" items={skills.databases} />
         <SkillCategory title="Machine Learning" items={skills.ml} />
-        <SkillCategory title="Tools & Platforms" items={skills.tools} />
-        <SkillCategory title="Devops" items={skills.Devops} />
+        <SkillCategory title="MLOps & DevOps" items={skills.mlopsDevops} />
+        <SkillCategory title="Generative AI & RAG" items={skills.genAI} />
+        <SkillCategory title="Tools" items={skills.tools} />
       </div>
     </section>
   );
